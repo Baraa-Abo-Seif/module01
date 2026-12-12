@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: The Young Traveller Grant is available to private-sector employees under 35.
+- What the portal says (section §2): The grant is for young people under 30 who are in an apprenticeship or vocational training. They must be enrolled in a training centre or have an ongoing apprenticeship contract, and rent a home near the training location or host company.
+- How I found out: I compared the AI's age limit and employment-based description with §2 of the official portal. The portal says under 30, not under 35, and requires apprenticeship or vocational training; being a private-sector employee under 35 is not enough.
+
+MISTAKE 2
+- What the AI says: The Large Family Bonus can be claimed by families with two dependent children.
+- What the portal says (section §3): The household must have at least 3 dependent children, and the youngest child must have been born less than 2 years ago (or be expected). The move must also take place between the 4th month of pregnancy and the youngest child's 2nd birthday, the application must be made within 6 months of the move, and income conditions apply.
+- How I found out: I checked the eligibility criteria in §3. The household in the exercise has two children aged 9 and 6, so it does not meet the minimum of 3 dependent children; its youngest child is also older than 2.
+
+MISTAKE 3
+- What the AI says: A “Family Mobility” tax credit exists, covering 25% of moving costs up to €2,000, claimed in box 7MF of the tax return.
+- What the portal says (section §1–§7; closing statement is unnumbered): The official portal lists no Family Mobility tax credit or box 7MF claim. It describes the Moving costs deduction in §5, and its unnumbered closing statement says that no other moving benefit is currently offered by Galactic Union organisations.
+- How I found out: I checked the portal's complete list of benefits (§1–§7), found the actual-expenses deduction in §5, and checked the unnumbered closing statement immediately after §7. Neither contains the claimed Family Mobility tax credit; the portal expressly says there are no other moving benefits.
