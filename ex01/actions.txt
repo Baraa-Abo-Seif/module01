@@ -1,30 +1,14 @@
-|                   Action                      |	    Owner	    |   Deadline                                                        |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Prepare and send 3D renders of the          |   Sofia Reyes     |                                                                   |
-|   three lamps in matt brass.                  |		            |   Within 3 days                                                   |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Produce the three matt brass prototypes.    |	Thomas Petit    |	In 9 days                                                       |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Update the AUBE packaging files with Bazar  |   Sofia Reyes     |   Exact deadline to be confirmed; new logo launches in 10 days    |  
-|   Betelgeuse's new logo, following the        |                   |                                                                   |
-|   attached brand guidelines.                  |	 	            |                                                                   |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Confirm the packaging-file deadline and     |       Bablo       |   As soon as possible; exact deadline not specified               |
-|   whether Helena's approval is required       |                   |                                                                   |
-|   before printing.                            |	                |                                                                   |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Confirm the final order quantity with       |       Bablo       |   Within 4 days                                                   |
-|   Helena and communicate it to Aiko.          |                   |                                                                   |
-|   The confirmed launch quantity is 1,500      |                   |                                                                   |
-|   units, with 300 additional units available  |                   |                                                                   |
-|   one week after launch.                      |	                |                                                                   |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Book transport for the confirmed quantity   |   Aiko Nguyen     |   Within 4 days                                                   |
-|   of glass globes.                            |		            |                                                                   |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Prepare a short AUBE status update covering |       Bablo       |   Before the management committee meeting in 2 days, at 9:00 a.m. |
-|   progress, risks and recommendations.        |  	                |	                                                                |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
-|   Arrange a call with Helena to discuss the   |       Bablo       |   Within the next few days                                        |
-|   project status and confirm quantities.      |	                |                                                                   |
-|-----------------------------------------------|-------------------|-------------------------------------------------------------------|
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send the 3 matt brass lamp renders; copper renders are cancelled. | Sofia Reyes | In 3 days |
+| Produce the 3 matt brass prototypes. | Thomas Petit | In 9 days |
+| Deliver the first 1,500 glass globes to the Light City site. | Kofi Mensah / Santraginus Glass | In 3 weeks |
+| Confirm the final quantity with Helena: 1,500 for launch, with 300 additional units delivered separately one week after launch; 2,000 at launch is not possible. | Project Manager | Within the next few days |
+| Confirm the exact globe quantity with Aiko so she can secure the carrier slot. | Project Manager | Within 4 days |
+| Book transport for the confirmed quantity of globes. | Aiko Nguyen | Within 4 days, before the carrier slot is lost |
+| Deliver the 300 additional globes, one week after the first delivery. | Kofi Mensah / Santraginus Glass | 1 week after the first delivery |
+| Complete and arrange the separate delivery of the 300 additional lamps. | Thomas Petit / Production | 1 week after launch |
+| Confirm the packaging file deadline and whether Helena must approve the artwork before printing. | Project Manager | As soon as possible; new logo takes effect in 10 days |
+| Update the AUBE packaging with the new Bazar Betelgeuse logo, following the supplied brand guidelines. | Sofia Reyes | File deadline to be confirmed; packaging must reflect the new logo |
+| Arrange the requested call with Helena to reassure her and confirm the quantity split. | Project Manager | In the next few days |
+| Send Marek a concise AUBE status update covering progress, risks and recommendations. | Project Manager | Before the management committee, in 2 days at 9:00 a.m. |
